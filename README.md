@@ -1,5 +1,11 @@
 # Ores Tech · Verify
 
+<!-- ores-discovery-v1 -->
+Ores Tech · Check claims against cited evidence and flag contradictions for review
+
+**Access** · Node.js module · [Agent instructions](SKILL.md) · [Ores Tech service catalog](https://github.com/CNWAOHIRI/ores-agent-pilot/blob/main/catalog.json)
+
+
 Check claims against supplied evidence with text matching rules. Review ambiguous claims manually.
 
 ## Local tests
