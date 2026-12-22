@@ -1,0 +1,13 @@
+{
+  "name": "ores-verify",
+  "author": "Ores Tech",
+  "description": "Check claims against supplied evidence with text matching rules. Review ambiguous claims manually.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./verify/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
